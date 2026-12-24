@@ -1,29 +1,27 @@
-# Nahue Santini
-
-**Desarrollador full stack. Convierto problemas cotidianos de Argentina en productos que se pueden abrir y usar.**
+<p><picture>
+  <source media="(max-width: 600px)" srcset="img/portada-celular.svg">
+  <img src="img/portada.svg" width="100%" alt="Nahue Santini, desarrollador full stack. Convierto problemas cotidianos en productos que se usan.">
+</picture></p>
 
 Trabajo en EventoSimple y Sos-Contador, y construyo productos propios de punta a punta: diseño, código, infraestructura y publicación.
 
-## Mis productos
+<p><a href="https://boletapp.com.ar"><picture>
+  <source media="(max-width: 600px)" srcset="img/boletapp-celular.svg">
+  <img src="img/boletapp.svg" width="100%" alt="Boletapp: boletas prolijas y las cuentas ya hechas">
+</picture></a></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://boletapp.com.ar"><img src="img/boletapp.png" alt="Boletapp: boletas prolijas y las cuentas ya hechas"></a>
-<h3>Boletapp</h3>
-<p>Boletas en PDF por WhatsApp para quienes venden en ferias, repartos o mostradores. La venta se registra sin señal y se sincroniza sola cuando vuelve la conexión.</p>
-<p><sub>React · TypeScript · IndexedDB · AWS Lambda · DynamoDB · CDK</sub></p>
-<p><a href="https://boletapp.com.ar"><b>Ver la landing</b></a> · <a href="https://app.boletapp.com.ar"><b>Abrir la app</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://aplicate.com.ar"><img src="img/aplicate.png" alt="Aplicate: tu tratamiento, semana a semana"></a>
-<h3>Aplicate</h3>
-<p>Dosis, comidas, gimnasio y progreso en un solo lugar para personas en tratamiento con GLP-1. Los datos de salud quedan en el teléfono de cada persona.</p>
-<p><sub>React · TypeScript · IndexedDB · PWA</sub></p>
-<p><a href="https://aplicate.com.ar"><b>Ver la landing</b></a> · <a href="https://app.aplicate.com.ar"><b>Abrir la app</b></a></p>
-</td>
-</tr>
-</table>
+**Boletapp** manda boletas en PDF por WhatsApp para quienes venden en ferias, repartos o mostradores. La venta se registra sin señal y se sincroniza sola cuando vuelve la conexión.<br><sub>React · TypeScript · IndexedDB · AWS Lambda · DynamoDB · CDK</sub>
+
+**[Ver la landing](https://boletapp.com.ar)** · **[Abrir la app](https://app.boletapp.com.ar)**
+
+<p><a href="https://aplicate.com.ar"><picture>
+  <source media="(max-width: 600px)" srcset="img/aplicate-celular.svg">
+  <img src="img/aplicate.svg" width="100%" alt="Aplicate: tu tratamiento, semana a semana">
+</picture></a></p>
+
+**Aplicate** reúne dosis, comidas, gimnasio y progreso para personas en tratamiento con GLP-1. Los datos de salud quedan en el teléfono de cada persona.<br><sub>React · TypeScript · IndexedDB · PWA</sub>
+
+**[Ver la landing](https://aplicate.com.ar)** · **[Abrir la app](https://app.aplicate.com.ar)**
 
 ## También
 
