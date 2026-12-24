@@ -26,7 +26,6 @@ Trabajo en EventoSimple y Sos-Contador, y construyo productos propios de punta a
 ## También
 
 - **[Cuánto valen hoy](https://cuantovalenhoy.com.ar)**: calculadora de inflación y comparación de precios de supermercados con datos públicos.
-- **[observatorio-usdt](https://github.com/nahuelnob/observatorio-usdt)**: ¿existe arbitraje real de USDT entre exchanges argentinos? 1.130 muestras en tres semanas; en 79 quedaba alguna ruta positiva después del costo de red.
 
 ## Cómo trabajo
 
